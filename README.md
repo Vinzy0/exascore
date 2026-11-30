@@ -1,5 +1,7 @@
 # ExaScore
 
+<img src="docs/banner.svg" width="100%" alt="ExaScore grades and ranks synthetic exams, then splits the same work across parallel workers and merges one ranking.">
+
 ExaScore grades and ranks synthetic student exams and benchmarks sequential versus parallel processing.
 
 I built the Python benchmark and the local web demo for our Parallel and Distributed Computing team final.

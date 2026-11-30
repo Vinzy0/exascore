@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">Grade it once. Then split it up.</title>
+  <desc id="d">ExaScore grades and ranks synthetic exams, then splits the same work across parallel workers and merges one ranking. The diagram is illustrative.</desc>
+  <rect width="1280" height="360" rx="24" fill="#141417"/>
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="58" y="122" fill="#ECEBE8" font-size="62" font-weight="600" letter-spacing="-2">Grade it once.</text>
+    <text x="58" y="190" fill="#C3DDBF" font-size="62" font-weight="600" letter-spacing="-2">Then split it up.</text>
+    <text x="61" y="242" fill="#CFCFCB" font-size="22">Grades and ranks exams, sequential versus parallel.</text>
+    <path d="M61 272H650" stroke="#2A2A2E"/>
+    <text x="61" y="308" fill="#9A9A9A" font-size="17" xml:space="preserve">Python multiprocessing<tspan fill="#C3DDBF">   ·   </tspan>Web demo<tspan fill="#C3DDBF">   ·   </tspan>Team course final</text>
+    <g transform="translate(760 43)">
+      <rect width="460" height="274" rx="18" fill="#1C1C20"/>
+      <g font-size="14" fill="#9A9A9A"><text x="24" y="38">Exams</text><text x="160" y="38">Workers</text><text x="320" y="38">Ranking</text></g>
+      <g fill="#3A3A40">
+        <rect x="24" y="58" width="96" height="9" rx="4.5"/><rect x="24" y="73" width="96" height="9" rx="4.5"/>
+        <rect x="24" y="106" width="96" height="9" rx="4.5"/><rect x="24" y="121" width="96" height="9" rx="4.5"/>
+        <rect x="24" y="154" width="96" height="9" rx="4.5"/><rect x="24" y="169" width="96" height="9" rx="4.5"/>
+        <rect x="24" y="202" width="96" height="9" rx="4.5"/><rect x="24" y="217" width="96" height="9" rx="4.5"/>
+      </g>
+      <g stroke="#3A3A40" stroke-width="1.5" fill="none">
+        <path d="M128 70H160M128 118H160M128 166H160M128 214H160"/>
+        <path d="M284 70C304 70 300 142 320 142M284 118C304 118 300 142 320 142M284 166C304 166 300 142 320 142M284 214C304 214 300 142 320 142"/>
+      </g>
+      <g fill="#26262B">
+        <rect x="160" y="52" width="124" height="36" rx="12"/><rect x="160" y="100" width="124" height="36" rx="12"/>
+        <rect x="160" y="148" width="124" height="36" rx="12"/><rect x="160" y="196" width="124" height="36" rx="12"/>
+      </g>
+      <g fill="#C3DDBF"><circle cx="178" cy="70" r="5"/><circle cx="178" cy="118" r="5"/><circle cx="178" cy="166" r="5"/><circle cx="178" cy="214" r="5"/></g>
+      <g font-size="14" fill="#ECEBE8"><text x="192" y="75">worker 1</text><text x="192" y="123">worker 2</text><text x="192" y="171">worker 3</text><text x="192" y="219">worker 4</text></g>
+      <rect x="320" y="82" width="116" height="34" rx="10" fill="#C3DDBF"/>
+      <text x="334" y="104" fill="#1A1A1A" font-size="14" font-weight="600">1</text>
+      <rect x="352" y="95" width="68" height="8" rx="4" fill="#1A1A1A" opacity=".3"/>
+      <g fill="#26262B"><rect x="320" y="124" width="116" height="34" rx="10"/><rect x="320" y="166" width="116" height="34" rx="10"/></g>
+      <g font-size="14" fill="#9A9A9A"><text x="334" y="146">2</text><text x="334" y="188">3</text></g>
+      <g fill="#3A3A40"><rect x="352" y="137" width="58" height="8" rx="4"/><rect x="352" y="179" width="48" height="8" rx="4"/></g>
+      <circle cx="30" cy="252" r="4" fill="#C3DDBF"/>
+      <text x="42" y="257" fill="#9A9A9A" font-size="14">Same ranking both ways</text>
+    </g>
+  </g>
+</svg>
