@@ -24,8 +24,6 @@ Run `python parallel.py` for the terminal benchmark or `python test_app.py` to c
 - **Merge sorted results.** The parent process adds the workers' pass counts and uses `heapq.merge` to assemble one ranking. Both modes break score ties by student ID.
 - **Compare the same work.** Both runs use the same synthetic batch and time processing after data generation. The demo checks the full rankings and pass counts before reporting whether they match. Starting workers and moving data can outweigh the savings for small batches.
 
-## What the AI got wrong
+## Lessons learned
 
-The initial AI-assisted version duplicated the grading, pass-counting, and sorting steps inside the worker. That left two places to maintain the same algorithm. The worker now calls `process_sequential` on its own chunk. [Commit `5e3c5d7`](https://github.com/Vinzy0/exascore/commit/5e3c5d75bcfcd35cbaf6811860ae579eeefadade)
-
-[Study notes and interview practice](docs/STUDY_NOTES.md)
+The first parallel version copied the grading, pass-counting and sorting code into each worker, so the same algorithm lived in two places. I changed each worker to call `process_sequential` on its own chunk. [Commit `5e3c5d7`](https://github.com/Vinzy0/exascore/commit/5e3c5d75bcfcd35cbaf6811860ae579eeefadade)
